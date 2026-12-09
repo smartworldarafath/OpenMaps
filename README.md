@@ -30,6 +30,12 @@
   <a href="https://github.com/smartworldarafath/OpenMaps/pulls" title="Pull Requests Welcome"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/badge-prs.svg"><img src="assets/readme/light/badge-prs.svg" alt="PRs Welcome" height="28"></picture></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/smartworldarafath/OpenMaps/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/OpenMaps/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/OpenMaps/"><img src="https://hits.sh/github.com/smartworldarafath/OpenMaps.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/OpenMaps/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/OpenMaps?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 </div>
 
 <h3 id="overview"><picture><source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/readme/dark/hm-overview.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/dark/h-overview.svg"><source media="(max-width: 640px)" srcset="assets/readme/light/hm-overview.svg"><img src="assets/readme/light/h-overview.svg" alt="Overview: Modern degoogled maps and navigation for Android" width="100%"></picture></h3>
@@ -250,8 +256,3 @@ OpenMaps is free software licensed under the **[MIT License](LICENSE)** © 2026 
 <sub>Search terms: OpenMaps, degoogled maps, Android navigation, Jetpack Compose map, MapLibre Android, OpenStreetMap navigation, GrapheneOS maps, offline GPS navigation, turn-by-turn routing, Overture maps android, privacy navigation.</sub>
 </div>
 
-<p align="center">
-  <a href="https://github.com/smartworldarafath/OpenMaps/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/OpenMaps/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/OpenMaps/"><img src="https://hits.sh/github.com/smartworldarafath/OpenMaps.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/OpenMaps/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/OpenMaps?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
