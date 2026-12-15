@@ -1078,3 +1078,16 @@ snapshot,tag,assets,downloads,kind
 2026-12-07,places-overlays,704,0,streamed
 2026-12-07,poi-packs,921,1,downloaded
 2026-12-07,road-features,463,0,downloaded
+2026-12-15,address-overlays,52,5,streamed
+2026-12-15,bake-conductor,1,0,downloaded
+2026-12-15,basemap-tiles,624,499,downloaded
+2026-12-15,building-overlays,361,6,streamed
+2026-12-15,cronet-runtime,9,0,downloaded
+2026-12-15,flock-cameras,2,1,downloaded
+2026-12-15,fuel-gb,2,0,downloaded
+2026-12-15,grid-cells,1,0,downloaded
+2026-12-15,maxspeed-overlays,454,3,streamed
+2026-12-15,obf-regions,0,0,downloaded
+2026-12-15,places-overlays,748,0,streamed
+2026-12-15,poi-packs,921,0,downloaded
+2026-12-15,road-features,463,0,downloaded
